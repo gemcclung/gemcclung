@@ -1,4 +1,3 @@
----
 # Geoffrey McClung
 
 **Fawxx.com**
@@ -32,4 +31,3 @@ That means AI running in real production, not demos. Print operations that have 
 ---
 
 *Based in Merrimac, Massachusetts.*
----
